@@ -1,0 +1,40 @@
+body{
+    background: linear-gradient(120deg, red, orange);
+}
+#container{
+    width: 450px;
+    padding: 25px 35px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(120deg, pink, rgb(28, 166, 231));
+    border-radius: 10px;
+    text-align: center;
+}
+p{
+    font-size: 25px;
+    font-weight: 600;
+}
+input{
+    width: 100%;
+    border: 1px solid black;
+    margin: 10px 0 20px;
+    outline: 0;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+button{
+    width: 60%;
+    height: 40px;
+    padding: 10px;
+    margin: 10px 0 20px;
+    background: blueviolet;
+    font-weight: bold;
+}
+#imgBox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
